@@ -261,6 +261,8 @@
 	"compose.sendNow": "Send now",
 	"compose.undoSend": "Undo",
 	"compose.carriedOver": "Carried over from the forwarded message",
+	"compose.previewAttachment": "Preview attachment",
+"compose.downloadAttachment": "Download attachment",
 	"compose.removeAttachment": "Remove attachment",
 	"compose.sentAsLink": "Too big to attach, so it's sent as a download link.",
 	"compose.cloudWarning.will": "This message is over the email size limit. Large files are sent as download cards.",
