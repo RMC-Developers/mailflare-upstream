@@ -2,7 +2,7 @@
 
 import { useEffect, useMemo, useRef, useState } from "react";
 import type { DragEvent } from "react";
-import { AlertCircle, BellRing, ChevronUp, FileText, Link2, Loader2, Maximize2, Minimize2, Minus, Paperclip, Pencil, Trash2, X } from "@/components/icons";
+import { AlertCircle, BellRing, ChevronUp, Download, Eye, FileText, Link2, Loader2, Maximize2, Minimize2, Minus, Paperclip, Pencil, Trash2, X } from "@/components/icons";
 import { useRouter } from "next/navigation";
 import { useLanguage } from "@/components/language-provider";
 import { Button } from "@/components/ui/button";
