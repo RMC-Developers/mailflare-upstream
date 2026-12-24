@@ -883,6 +883,30 @@ export function ComposeForm({
 				)}
 				<span className={cn("relative max-w-48 truncate font-medium", failed && "text-fg-muted")}>{item.name}</span>
 				<span className="relative text-xs text-neutral-500">{linked && item.type ? `${item.type} - ${formatAttachmentSize(item.size)}` : formatAttachmentSize(item.size)}</span>
+				{item.stored && draftId && (
+    <>
+        <a
+            href={`/api/messages/${draftId}/attachments/${item.id}?preview=1`}
+            target="_blank"
+            rel="noopener noreferrer"
+            title={t("compose.previewAttachment")}
+            aria-label={t("compose.previewAttachment")}
+            className="relative rounded-full p-1 text-neutral-500 hover:bg-neutral-200 hover:text-neutral-700"
+        >
+            <Eye className="h-3.5 w-3.5" />
+            <span className="sr-only">{t("compose.previewAttachment")}</span>
+        </a>
+        <a
+            href={`/api/messages/${draftId}/attachments/${item.id}?download=1`}
+            title={t("compose.downloadAttachment")}
+            aria-label={t("compose.downloadAttachment")}
+            className="relative rounded-full p-1 text-neutral-500 hover:bg-neutral-200 hover:text-neutral-700"
+        >
+            <Download className="h-3.5 w-3.5" />
+            <span className="sr-only">{t("compose.downloadAttachment")}</span>
+        </a>
+    </>
+)}
 				<button type="button" onClick={item.onRemove} className="relative rounded-full p-1 text-neutral-500 hover:bg-neutral-200 hover:text-neutral-700">
 					<X className="h-3.5 w-3.5" />
 					<span className="sr-only">{t("compose.removeAttachment")}</span>
